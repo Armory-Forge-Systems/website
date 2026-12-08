@@ -4,7 +4,7 @@
     "volume_i": "Articles 1-50",
     "volume_ii": "Articles 51-99"
   },
-  "article_count": 65,
+  "article_count": 66,
   "articles": [
     {
       "issue": 1,
@@ -571,6 +571,15 @@
       "category": null,
       "date": "November 2026",
       "url": "/articles/eleven-days-three-trillion.html",
+      "unnumbered": false
+    },
+    {
+      "issue": 64,
+      "slug": "the-holidays-are-running-on-ai",
+      "title": "45% of Your Competitors Are Running the Holidays on AI",
+      "category": null,
+      "date": "December 2026",
+      "url": "/articles/the-holidays-are-running-on-ai.html",
       "unnumbered": false
     },
     {
