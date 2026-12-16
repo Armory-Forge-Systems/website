@@ -1,10 +1,10 @@
 {
-  "library": "The Signet — Armory Forge Systems",
+  "library": "The Signet \u2014 Armory Forge Systems",
   "volumes": {
     "volume_i": "Articles 1-50",
     "volume_ii": "Articles 51-99"
   },
-  "article_count": 66,
+  "article_count": 67,
   "articles": [
     {
       "issue": 1,
@@ -126,7 +126,7 @@
     {
       "issue": 14,
       "slug": "your-ai-makes-things-up",
-      "title": "Why Your AI Assistant Makes Things Up — and How RAG Fixes It",
+      "title": "Why Your AI Assistant Makes Things Up \u2014 and How RAG Fixes It",
       "category": "AI",
       "date": "August 2026",
       "url": "/articles/your-ai-makes-things-up.html",
@@ -135,7 +135,7 @@
     {
       "issue": 15,
       "slug": "ai-for-law-firms",
-      "title": "Your Law Firm Is Missing Calls — and Cases",
+      "title": "Your Law Firm Is Missing Calls \u2014 and Cases",
       "category": "AI",
       "date": "August 2026",
       "url": "/articles/ai-for-law-firms.html",
@@ -144,7 +144,7 @@
     {
       "issue": 16,
       "slug": "automation-arms-your-team",
-      "title": "Automation Isn't About Replacing People — It's About Arming Them",
+      "title": "Automation Isn't About Replacing People \u2014 It's About Arming Them",
       "category": "AUTOMATION",
       "date": "August 2026",
       "url": "/articles/automation-arms-your-team.html",
@@ -162,7 +162,7 @@
     {
       "issue": 18,
       "slug": "ai-for-real-estate-agents",
-      "title": "Your Real Estate Business Is Missing Calls — and Listings",
+      "title": "Your Real Estate Business Is Missing Calls \u2014 and Listings",
       "category": "REAL ESTATE",
       "date": "August 2026",
       "url": "/articles/ai-for-real-estate-agents.html",
@@ -171,7 +171,7 @@
     {
       "issue": 19,
       "slug": "ai-for-doctors",
-      "title": "Doctors Don't Need a Better Receptionist — They Need a Better Revenue Cycle",
+      "title": "Doctors Don't Need a Better Receptionist \u2014 They Need a Better Revenue Cycle",
       "category": "HEALTHCARE",
       "date": "August 2026",
       "url": "/articles/ai-for-doctors.html",
@@ -180,7 +180,7 @@
     {
       "issue": 20,
       "slug": "your-construction-company-is-missing-calls",
-      "title": "Your Construction Company Is Missing Calls — and Bids",
+      "title": "Your Construction Company Is Missing Calls \u2014 and Bids",
       "category": "CONSTRUCTION",
       "date": "August 2026",
       "url": "/articles/your-construction-company-is-missing-calls.html",
@@ -216,7 +216,7 @@
     {
       "issue": 24,
       "slug": "small-business-has-a-new-army",
-      "title": "Small Business Has a New Army — Don't Build a God Agent",
+      "title": "Small Business Has a New Army \u2014 Don't Build a God Agent",
       "category": "AI AGENTS",
       "date": "August 2026",
       "url": "/articles/small-business-has-a-new-army.html",
@@ -225,7 +225,7 @@
     {
       "issue": 25,
       "slug": "we-found-a-leak-in-our-own-code",
-      "title": "We Found a Real Leak in Our Own Code — and Spent the Rest of the Day Locking the Door",
+      "title": "We Found a Real Leak in Our Own Code \u2014 and Spent the Rest of the Day Locking the Door",
       "category": "CYBERSECURITY",
       "date": "August 2026",
       "url": "/articles/we-found-a-leak-in-our-own-code.html",
@@ -234,7 +234,7 @@
     {
       "issue": 26,
       "slug": "your-first-ai-employee",
-      "title": "How to Hire Your First AI Employee — Start With One Job, Not a God Agent",
+      "title": "How to Hire Your First AI Employee \u2014 Start With One Job, Not a God Agent",
       "category": "AI AGENTS",
       "date": "August 2026",
       "url": "/articles/your-first-ai-employee.html",
@@ -288,7 +288,7 @@
     {
       "issue": 32,
       "slug": "the-age-of-agents-is-here",
-      "title": "The Age of Agents Is Here — Apple Is Selling the Hardware for It",
+      "title": "The Age of Agents Is Here \u2014 Apple Is Selling the Hardware for It",
       "category": "AI AGENTS",
       "date": "August 2026",
       "url": "/articles/the-age-of-agents-is-here.html",
@@ -594,11 +594,20 @@
     {
       "issue": null,
       "slug": "introducing-the-armorer",
-      "title": "Introducing The Armorer — AFS's First AI Agent",
+      "title": "Introducing The Armorer \u2014 AFS's First AI Agent",
       "category": "LIVE NOW",
       "date": "July 2026",
       "url": "/articles/introducing-the-armorer.html",
       "unnumbered": true
+    },
+    {
+      "issue": 65,
+      "slug": "eight-agents-per-employee",
+      "title": "Anthropic Has Eight Agents for Every Employee. Read the Bureaucracy Part Twice.",
+      "category": "AI Agents",
+      "date": "December 2026",
+      "url": "/articles/eight-agents-per-employee.html",
+      "unnumbered": false
     }
   ]
 }

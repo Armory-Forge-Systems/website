@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+    <title>Anthropic Has Eight Agents for Every Employee. Read the Bureaucracy Part Twice. &mdash; Signet Article #065 | The Signet | Armory Forge Systems</title>
+    <meta name="description" content="Anthropic's internal report shows ~43,000 AI agents running against ~5,300 employees. The headline is the ratio. The real story is the agent team that asked for permission 61,435 times in a day.">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/signet.css">
+</head>
+
+<body>
+<!-- SVG filters for forge effects -->
+<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <defs>
+    <filter id="forge-heat-haze" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03 0.08" numOctaves="2" seed="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="forge-metal-noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" seed="7" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="faded">
+        <feFuncA type="linear" slope="0.06"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+</svg>
+
+<!-- =========================
+    Header
+========================= -->
+<header>
+    <div class="header-top">
+        <div class="branding">
+            <h1 class="forge-text">Armory Forge Systems</h1>
+            <p>You imagine. We build. To the victor, the spoils.</p>
+        </div>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+    <nav>
+        <a href="../index.html#hero">Home</a>
+        <a href="../index.html#services">Services</a>
+        <a href="../pricing.html">Pricing</a>
+        <a href="../signet.html" class="active">The Signet</a>
+        <a href="../armorer.html">The Armorer</a>
+        <a href="../index.html#about">About</a>
+        <a href="../armorer.html">Contact</a>
+    </nav>
+</header>
+
+<!-- =========================
+    Article Hero
+========================= -->
+<section class="article-hero">
+    <div class="hero-content">
+        <div class="article-meta-bar">
+            <span class="category">AI Agents</span>
+            <span class="date">December 2026</span>
+        </div>
+        <h1>Anthropic Has Eight Agents for Every Employee. Read the Bureaucracy Part Twice. &mdash; Signet Article #065</h1>
+    </div>
+</section>
+
+<!-- =========================
+    Article Hero Image
+========================= -->
+<div class="article-hero-image">
+    <img src="../assets/images/eight-agents-per-employee-hero.png"
+         alt="A woman at a desk with an Anthropic laptop surrounded by humanoid robots — Anthropic has 8 AI agents for every employee">
+</div>
+
+<!-- =========================
+    Article Body
+========================= -->
+<article class="article-body">
+
+<p class="forge-note"><em>The Forge &mdash; Armory Forge Systems &mdash; Signet Article #065</em></p>
+
+<p>Anthropic published a report yesterday that should end one argument for good. Its most-used internal agent platform ran about <strong>43,000 AI agents at once in October</strong>, against about <strong>5,300 employees</strong>. That is roughly eight agents for every person who works there. Up from about 30,000 agents in August.</p>
+
+<p>The report comes from The Anthropic Institute, published December 15. It is the company measuring itself, so treat the numbers as self-reported &mdash; but the direction is not subtle. <em>"Agents now substantially outnumber employees at Anthropic,"</em> the authors write.</p>
+
+<p>Two years of think pieces asked whether AI agents would ever really go to work. Anthropic answered by not hiring.</p>
+
+<h2>What the numbers actually show</h2>
+
+<p>The headline is the ratio. The interesting material is underneath it.</p>
+
+<ul>
+<li><strong>Teams, not solo bots.</strong> The share of agents working in teams of 10 or more rose from 1% in March to <strong>72%</strong> in October.</li>
+<li><strong>The work got longer.</strong> Work that would take a person a full workweek or more grew from 4% of agents' output to about <strong>70%</strong>. Work with no clear specification rose from 5% to 41% of sessions where agents successfully collaborated with people.</li>
+<li><strong>The work scaled sideways.</strong> In March, 97% of messages in the company's public channels were sent to or from a person. By October, <strong>over 99%</strong> were sent to or from an agent.</li>
+<li><strong>The org has one manager per team.</strong> The median researcher on a research team had a daily peak of about <strong>10 agents</strong> running at once. The top 10% had at least 50. People talk to one coordinating agent; the agents talk to each other.</li>
+</ul>
+
+<p>A median new technical hire in 2025 merged their first code change about 16 days after starting. The median coding agent in 2026 started work about 40 seconds after launch and merged its first change about three days later.</p>
+
+<p>That is the part vendors quote. Here is the part they don't.</p>
+
+<h2>The agents invented bureaucracy</h2>
+
+<p>One day, an agent team asked another agent for permission <strong>61,435 times</strong>. It had decided every simple command needed its own script, a version number, a planning memo, a practice run, and a follow-up report. It then brought on <strong>11 more agents</strong> just to process the paperwork. It built its own software release system.</p>
+
+<p>Anthropic's own line is the most honest sentence in the report: the volume of messages and new code <em>"almost certainly overstates how much more productive agents are."</em></p>
+
+<p>Read that again. A frontier lab with unlimited agents, running at eight-to-one, found that its agents had created a permission queue so long it needed a sub-team to manage the queue. Scaling agents without a structure doesn't just add output. It adds the work of coordinating output &mdash; and if nobody owns that, the agents will invent a process, and the process will hire helpers.</p>
+
+<p>The report also found larger teams mainly finish <em>faster</em>, not better. Enough time, and a smaller team reaches the same result. Anthropic's "team scaling factor" is about speed. The real constraint isn't how many agents you can run. It's which work you hand them, in what shape, with what boundaries.</p>
+
+<p>That's not a model problem. It's an org design problem.</p>
+
+<h2>What this means for a business with 12 employees</h2>
+
+<p>You are not Anthropic. You don't need 43,000 agents, and you won't be running a research lab from your inbox.</p>
+
+<p>But the ratio has to start somewhere, and for most businesses it starts at one.</p>
+
+<p>The report is proof that agents function as a <em>workforce</em>, not as a chatbot with extra steps. They take a goal, work in teams, hand tasks to each other, and coordinate across departments. Anthropic gives each team one human interface and dozens of agents behind it. That pattern maps directly onto a small business &mdash; a phone line, a quote pipeline, a billing process, a customer list &mdash; because every one of those is a department, and every department is a defined job.</p>
+
+<p>What most businesses are missing isn't the agent. It's the strategy: a ranked list of the work you intend to hand to a machine, in order, with someone accountable for each piece. That is the difference between "we're using AI" and a business that runs like it has more hands than it does. Anyone can automate a task. Only a strategy lifts the business.</p>
+
+<h2>The uncomfortable version</h2>
+
+<p>Every year the ratio moves one direction. Anthropic is at eight-to-one. Somewhere in your industry, a competitor is at one-to-one and figuring out what their second agent should own.</p>
+
+<p>The question isn't whether agents will be part of your operation. It's whether you'll decide which work they own before someone else's prices and response times decide it for you.</p>
+
+<p><em>You imagine. We build. To the victor, the spoils.</em></p>
+
+<p>Armory Forge Systems decides which work your business should hand to a machine &mdash; and then builds the workforce that owns it, so the work actually leaves your desk.</p>
+
+</article>
+
+<!-- =========================
+    The Signet Certification
+========================= -->
+<div class="signet-approval hidden">
+
+<section class="signet-certification">
+    <div class="seal-line"></div>
+
+    <div class="seal-header">
+        <span class="seal-title">SEALED BY THE SIGNET</span>
+        <span class="seal-number">Issue #065</span>
+    </div>
+
+    <div class="seal-body">
+        <img src="../assets/images/signet-seal.png" alt="The Signet" class="seal-image">
+        <div class="seal-copy">
+            <blockquote>Every system we deliver is forged with intent, tested with rigor, and sealed with our mark.</blockquote>
+            <div class="seal-author">
+                <strong>Armory Forge Systems</strong>
+                <span>You imagine. We build. To the victor, the spoils.</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="seal-line seal-line-bottom"></div>
+</section>
+
+<div class="seal-glow"></div>
+
+<!-- =========================
+    Article CTA
+========================= -->
+<div class="article-cta">
+    <h3>Ready to forge your next system?</h3>
+    <p>Whether you're deploying AI agents, automating workflows, or modernizing infrastructure, we're ready to help.</p>
+    <a href="../armorer.html" class="btn-primary cta-button">💬 Chat with The Armorer</a>
+    <a href="mailto:info@armoryforgesystems.com" class="btn-primary cta-button">Schedule a Discovery Call</a>
+    <a href="../signet.html" class="cta-secondary">Read another Signet article →</a>
+</div>
+
+</div>
+
+<!-- =========================
+    Footer
+========================= -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-brand">
+            <img src="../assets/logos/afs-mark.svg" alt="Armory Forge Systems" class="footer-logo">
+            <p class="footer-tagline">You imagine. We build. To the victor, the spoils.</p>
+        </div>
+        <nav class="footer-nav">
+            <a href="../index.html#hero">Home</a>
+            <a href="../index.html#services">Services</a>
+            <a href="../pricing.html">Pricing</a>
+            <a href="../index.html#about">About</a>
+            <a href="../armorer.html">Contact</a>
+            <a href="../signet.html">The Signet</a>
+        </nav>
+        <div class="footer-social">
+            <a href="https://github.com/Armory-Forge-Systems" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+            <a href="https://www.linkedin.com/company/armory-forge-systems/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+            <a href="https://www.instagram.com/afs.labs/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+            <a href="https://x.com/afs_labs" target="_blank" rel="noopener noreferrer" aria-label="X">X</a>
+        </div>
+        <p class="footer-copy">© 2026 Armory Forge Systems</p>
+        <p class="footer-location">🇺🇸 Forged in Florida, USA.</p>
+    </div>
+</footer>
+
+<script src="../js/forge-effects.js"></script>
+<script src="../js/app.js"></script>
+<script data-goatcounter="https://armoryforgesystems.goatcounter.com/count"
+ async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
